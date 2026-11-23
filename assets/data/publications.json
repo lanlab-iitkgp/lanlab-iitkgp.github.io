@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-16T15:29:46Z",
+  "generated": "2026-11-23T17:52:30Z",
   "source": "OpenAlex",
   "orcid": "0000-0002-2246-9905",
   "openalex_author_id": "A5053463467",
@@ -59,7 +59,7 @@
       "doi_url": "https://doi.org/10.1016/j.yofte.2025.104545",
       "openalex_url": "https://openalex.org/W7118070948",
       "pdf_url": null,
-      "cited_by_count": 1
+      "cited_by_count": 3
     },
     {
       "title": "Handling Real-time Slice Requests with QoS-Aware Offline Optimization and Online Adaptation",
@@ -93,7 +93,7 @@
       "doi_url": "https://doi.org/10.1016/j.yofte.2025.104332",
       "openalex_url": "https://openalex.org/W4412734531",
       "pdf_url": null,
-      "cited_by_count": 3
+      "cited_by_count": 4
     },
     {
       "title": "Causality-driven RL-based Scheduling Policies for Diverse Delay Constraints",
@@ -109,7 +109,7 @@
       "doi_url": "https://doi.org/10.1109/icmlcn64995.2025.11140535",
       "openalex_url": "https://openalex.org/W4413967421",
       "pdf_url": null,
-      "cited_by_count": 2
+      "cited_by_count": 4
     },
     {
       "title": "Delay and Cycle Time Analysis for Immersive Experience Using IPACT DBA",
@@ -162,7 +162,7 @@
       "doi_url": "https://doi.org/10.1109/tnsm.2024.3509636",
       "openalex_url": "https://openalex.org/W4404914893",
       "pdf_url": null,
-      "cited_by_count": 4
+      "cited_by_count": 6
     },
     {
       "title": "Desynchronized Wake-Up Algorithm for Energy Efficient EPON-Based 5G Backhaul",
@@ -213,7 +213,7 @@
       "doi_url": "https://doi.org/10.1109/lnet.2023.3316390",
       "openalex_url": "https://openalex.org/W4386766852",
       "pdf_url": "https://arxiv.org/pdf/2307.08987",
-      "cited_by_count": 18
+      "cited_by_count": 20
     },
     {
       "title": "Modified Split-Rendering Architecture to Enable AI-Assisted Application-Aware MAC for XR Slice",
@@ -248,7 +248,7 @@
       "doi_url": "https://doi.org/10.1109/tccn.2023.3254512",
       "openalex_url": "https://openalex.org/W4323644215",
       "pdf_url": null,
-      "cited_by_count": 14
+      "cited_by_count": 16
     },
     {
       "title": "XR-specific C-DRX Enhancement for UE power saving in 5G NR",
@@ -315,13 +315,13 @@
       ],
       "lead_author_index": 0,
       "year": 2022,
-      "date": "2022-03-30",
+      "date": "2022-04-29",
       "venue": "Journal of Optical Communications and Networking",
       "type": "article",
       "doi_url": "https://doi.org/10.1364/jocn.446872",
       "openalex_url": "https://openalex.org/W4220940891",
       "pdf_url": "https://arxiv.org/pdf/2109.02186",
-      "cited_by_count": 16
+      "cited_by_count": 17
     },
     {
       "title": "Queuing Analysis of QoS Aware Microwave Power Transfer Enabled CR-IoT Network",
@@ -339,7 +339,7 @@
       "doi_url": "https://doi.org/10.1109/twc.2022.3152568",
       "openalex_url": "https://openalex.org/W4214545717",
       "pdf_url": "https://arxiv.org/pdf/2103.08875",
-      "cited_by_count": 5
+      "cited_by_count": 6
     },
     {
       "title": "Online Slice Reconfiguration for End-to-End QoE in 6G Applications",
@@ -444,7 +444,7 @@
       "doi_url": "https://doi.org/10.1109/jlt.2020.2973226",
       "openalex_url": "https://openalex.org/W3005784241",
       "pdf_url": null,
-      "cited_by_count": 1
+      "cited_by_count": 2
     },
     {
       "title": "A 1-approximation algorithm for energy-efficient TDM-PON guaranteeing SLA of up-stream and down-stream traffic",
@@ -461,7 +461,7 @@
       "doi_url": "https://doi.org/10.48550/arxiv.1902.04004",
       "openalex_url": "https://openalex.org/W2931998226",
       "pdf_url": "https://arxiv.org/pdf/1902.04004",
-      "cited_by_count": 0
+      "cited_by_count": 1
     },
     {
       "title": "Economic Analysis of TWDM PONs: A Sustainability and Policy-Making Perspective",
@@ -473,7 +473,7 @@
       ],
       "lead_author_index": 1,
       "year": 2019,
-      "date": "2019-02-07",
+      "date": "2019-02-08",
       "venue": "Journal of Optical Communications and Networking",
       "type": "article",
       "doi_url": "https://doi.org/10.1364/jocn.11.000079",
@@ -515,7 +515,7 @@
       "doi_url": "https://doi.org/10.1364/jocn.10.000260",
       "openalex_url": "https://openalex.org/W2790879866",
       "pdf_url": "https://arxiv.org/pdf/1708.09218",
-      "cited_by_count": 21
+      "cited_by_count": 22
     },
     {
       "title": "Performance of BPSK and BFSK digital modulation schemes in colored noise scenario",
