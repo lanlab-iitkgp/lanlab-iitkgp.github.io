@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T18:55:10Z",
+  "generated": "2026-12-07T18:58:35Z",
   "source": "OpenAlex",
   "orcid": "0000-0002-2246-9905",
   "openalex_author_id": "A5053463467",
@@ -24,7 +24,7 @@
       "doi_url": "https://doi.org/10.1016/j.mlwa.2026.100938",
       "openalex_url": "https://openalex.org/W7166309785",
       "pdf_url": "https://doi.org/10.1016/j.mlwa.2026.100938",
-      "cited_by_count": 1
+      "cited_by_count": 2
     },
     {
       "title": "Exploration of XR traffic with IPACT and IPACT-GE DBAs for immersive communication",
@@ -41,7 +41,7 @@
       "doi_url": "https://doi.org/10.1016/j.comnet.2026.112248",
       "openalex_url": "https://openalex.org/W7140220665",
       "pdf_url": null,
-      "cited_by_count": 1
+      "cited_by_count": 2
     },
     {
       "title": "Application-aware MAC scheduling for XR over EPON-based 6G-backhaul",
@@ -59,7 +59,7 @@
       "doi_url": "https://doi.org/10.1016/j.yofte.2025.104545",
       "openalex_url": "https://openalex.org/W7118070948",
       "pdf_url": null,
-      "cited_by_count": 3
+      "cited_by_count": 4
     },
     {
       "title": "Handling Real-time Slice Requests with QoS-Aware Offline Optimization and Online Adaptation",
@@ -93,7 +93,7 @@
       "doi_url": "https://doi.org/10.1016/j.yofte.2025.104332",
       "openalex_url": "https://openalex.org/W4412734531",
       "pdf_url": null,
-      "cited_by_count": 4
+      "cited_by_count": 5
     },
     {
       "title": "Causality-driven RL-based Scheduling Policies for Diverse Delay Constraints",
@@ -248,7 +248,7 @@
       "doi_url": "https://doi.org/10.1109/tccn.2023.3254512",
       "openalex_url": "https://openalex.org/W4323644215",
       "pdf_url": null,
-      "cited_by_count": 16
+      "cited_by_count": 17
     },
     {
       "title": "XR-specific C-DRX Enhancement for UE power saving in 5G NR",
@@ -391,7 +391,7 @@
       "doi_url": "https://doi.org/10.1109/tgcn.2021.3093092",
       "openalex_url": "https://openalex.org/W3176014921",
       "pdf_url": "https://arxiv.org/pdf/1909.10918",
-      "cited_by_count": 4
+      "cited_by_count": 3
     },
     {
       "title": "SLA-Aware Protocol Design for Energy-Efficient OLT Transmitter in TWDM-EPON",
@@ -408,7 +408,7 @@
       "doi_url": "https://doi.org/10.1109/tgcn.2021.3089746",
       "openalex_url": "https://openalex.org/W3176962112",
       "pdf_url": null,
-      "cited_by_count": 8
+      "cited_by_count": 7
     },
     {
       "title": "A Cost Effective Architecture and Throughput Efficient Dynamic Bandwidth Allocation Protocol for Fog Computing Over EPON",
