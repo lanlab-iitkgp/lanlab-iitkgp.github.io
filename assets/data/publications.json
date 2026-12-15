@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T18:58:35Z",
+  "generated": "2026-12-15T01:17:07Z",
   "source": "OpenAlex",
   "orcid": "0000-0002-2246-9905",
   "openalex_author_id": "A5053463467",
@@ -161,7 +161,7 @@
       "type": "article",
       "doi_url": "https://doi.org/10.1109/tnsm.2024.3509636",
       "openalex_url": "https://openalex.org/W4404914893",
-      "pdf_url": null,
+      "pdf_url": "https://doi.org/10.5281/zenodo.13646986",
       "cited_by_count": 6
     },
     {
