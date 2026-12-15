@@ -1038,6 +1038,13 @@ a.chip:hover {
   padding: 0.15rem 0.55rem;
 }
 
+/* Variant for a live, time-bound opening (e.g. "Open · apply by …") */
+.provisional-tag--open {
+  color: var(--accent);
+  border-color: color-mix(in srgb, var(--accent) 55%, transparent);
+  background: color-mix(in srgb, var(--accent) 10%, transparent);
+}
+
 .contact-card {
   background: var(--surface);
   border: 1px solid var(--border);
